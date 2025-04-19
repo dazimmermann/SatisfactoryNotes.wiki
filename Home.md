@@ -1,4 +1,4 @@
-Relative Build Costs for Dual Track with Loops vs Single Track with Spurs
+# Relative Build Costs for Dual Track with Loops vs Single Track with Spurs
 ## Cost of Locomotive
 * 5 Modular Frame
 * 10 Motor
